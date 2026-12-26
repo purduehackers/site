@@ -88,7 +88,7 @@ const Home: NextPage<HomeFetchedEventsProps> = ({
           />
           <meta name="twitter:card" content="summary_large_image" />
           <meta property="og:type" content="website" />
-          <title>Purdue Hackers</title>
+          <title>Purdue Hackers · Website archive</title>
         </Head>
         <Hero />
         <hr className="border-2 border-black border-dashed" />

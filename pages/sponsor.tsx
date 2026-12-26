@@ -15,7 +15,7 @@ export default function Sponsor(): JSX.Element {
           content="All the most talented, creative, & dedicated engineers congregate in Purdue Hackers to make real projects. Get directly in front of them by sponsoring us."
         />
         <meta property="og:type" content="website" />
-        <title>Sponsor | Purdue Hackers</title>
+        <title>Sponsor | Purdue Hackers archive</title>
       </Head>
       <header className="border-b-4 bg-amber-300 print:bg-amber-300 border-black">
         <div className="py-16 flex flex-col gap-y-4">

@@ -52,6 +52,7 @@ export default function App({ Component, pageProps }: AppProps) {
   return (
     <>
       <Head>
+        <meta name="robots" content="noindex, follow" />
         <meta name="theme-color" content="#D97706" />
         <link
           rel="icon"
@@ -67,6 +68,16 @@ export default function App({ Component, pageProps }: AppProps) {
       <main
         className={`${spaceGrotesk.variable} ${ibmPlexSerif.variable} ${inter.variable} ${spaceMono.variable} ${pressStart.variable} ${alegreya.variable} font-main`}
       >
+        <aside className="bg-black px-4 py-2 text-center text-sm text-white print:hidden">
+          This is an archived Purdue Hackers site.{' '}
+          <a href="https://www.purduehackers.com/" className="underline">
+            Visit the current site
+          </a>{' '}
+          or{' '}
+          <a href="https://events.purduehackers.com/" className="underline">
+            find upcoming events
+          </a>.
+        </aside>
         <Component {...pageProps} />
       </main>
       <Analytics />
