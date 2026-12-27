@@ -52,6 +52,7 @@ export default function App({ Component, pageProps }: AppProps) {
   return (
     <>
       <Head>
+        <meta name="robots" content="noindex, follow" />
         <meta name="theme-color" content="#D97706" />
         <link
           rel="icon"
